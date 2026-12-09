@@ -87,7 +87,7 @@ def process_file(uploaded_file, passport):
         if all(sws.cell(r, c).value is None for c in range(1, sws.max_column + 1)):
             continue
 
-        if not norm(sws.cell(r, src_headers["КОД ТОВАРА"]).value):
+        if not norm(sws.cell(r, src_headers[norm("код товара")]).value):
             continue
 
         comp = sws.cell(r, comp_col).value
